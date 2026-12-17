@@ -8,9 +8,9 @@ El sistema fue desarrollado utilizando PHP Nativo, MySQL, HTML5, CSS3, JavaScrip
 La aplicación implementa controles de acceso por roles, seguridad en autenticación, generación de comprobantes, historial técnico de vehículos y seguimiento del estado de las órdenes de servicio.
 
 👨‍💻 Integrantes
-Josué Alejandro Velásquez Tepe - 000151607
-Lindsay Mijhal Álvarez Gaitán -	000147408
-Moisés Castro Tzorin - 000147844
+Josué Alejandro Velásquez Tepe - 
+Lindsay Mijhal Álvarez Gaitán -	
+Moisés Castro Tzorin -
 
 Curso: Análisis y Diseño de Sistemas
 
